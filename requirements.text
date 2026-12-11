@@ -1,0 +1,37 @@
+# 💳 FinTrack — Personal Finance & Expense Dashboard
+
+An interactive, real-time **Personal Finance & Expense Tracker Dashboard** built with Python, Streamlit, Pandas, NumPy, and Matplotlib. 
+
+This application helps users log daily expenses, filter spending across categories, visualize financial habits, and export clean transaction reports—all without needing an external database or initial CSV file.
+
+---
+
+## ✨ Key Features
+
+* **Real-Time Expense Logging:** Add new transactions dynamically via an interactive sidebar form with date, category, amount, and payment mode.
+* **Live KPI Metrics:** Instantly calculates Total Spend, Average Transaction, Highest Single Expense, and Top Spending Category using **NumPy**.
+* **Interactive Category Filtering:** Filter charts, metrics, and transaction tables on the fly by selecting specific spending categories.
+* **Data Visualizations:**
+  * **Category Breakdown Donut Chart:** Displays percentage distribution across expense categories.
+  * **Daily Spending Trend Line Chart:** Tracks daily outflows with a shaded area fill and a dashed average reference line.
+* **CSV Export:** Download filtered transaction records directly as a `.csv` file for external reporting.
+* **Auto-Generated Demo Data:** Comes pre-loaded with 60 realistic sample transactions so the dashboard works right out of the box.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Python 3.x** — Core logic, session state management, and data handling
+* **Streamlit** — Web application framework and custom UI styling
+* **Pandas** — DataFrame manipulation, filtering, grouping, and CSV generation
+* **NumPy** — Weighted random data generation and statistical calculations
+* **Matplotlib** — Custom donut and trend-line visualizations
+
+---
+
+## 🚀 How to Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/your-username/fintrack-expense-dashboard.git](https://github.com/your-username/fintrack-expense-dashboard.git)
+   cd fintrack-expense-dashboard
